@@ -1,10 +1,11 @@
-Data set name: PMST Nunthangtampak Kom
+Data set name: PMST Nungthangtampak Kom
 
-Data set developer(s): Susie Kanshouwa, Sandra Auderset, Antonia Pauly
+Data set developer(s): Susie Kanshouwa, Antonia Pauly, Sandra Auderset
 
 Data sheet author(s): Susie Kanshouwa, Sandra Auderset
 
-Others who contributed to this document: Leivon Asong Kom, Leivon Margina Kom, Hmangte Khupyalal Kom
+Others who contributed to this document: Leivon Asong Kom, Leivon Margina Kom, Leivon Renu Kom, Hmangte Khupyalal Kom
+
 
 
 # Motivation
@@ -35,58 +36,34 @@ For Nungthangtampak, it is a version of the community orthography used by speake
 
 **How many instances are there in total?**
 
-* Number of inflected forms: 294
-* Number of unique inflected forms: 210
+* Number of inflected forms: 472
+* Number of unique inflected forms: 343
 * Number of unique scenarios (person, number, TAM, polarity combinations): 163
 * Number of inflected forms per paradigm and subparadigm:
 
-|paradigm |variants_tag  |analysis_tag           |  n|
-|:--------|:-------------|:----------------------|--:|
-|pron     |unspecified   |                       |  8|
-|fut.aff  |dialect_var   |fusion                 |  1|
-|fut.aff  |dialect_var   |fusion; morphophon     |  1|
-|fut.aff  |dialect_var   |mult_exponence         |  1|
-|fut.aff  |dialect_var   |                       |  3|
-|fut.aff  |formal        |fusion                 |  1|
-|fut.aff  |formal        |mult_exponence         |  2|
-|fut.aff  |formal        |                       | 19|
-|fut.aff  |informal      |fusion                 | 19|
-|fut.aff  |informal      |fusion; mult_exponence |  1|
-|fut.aff  |informal      |mult_exponence         |  1|
-|fut.aff  |sociolect_var |fusion                 |  8|
-|fut.aff  |sociolect_var |fusion; variable_order |  1|
-|fut.aff  |sociolect_var |                       |  5|
-|fut.aff  |unspecified   |fusion                 |  5|
-|fut.aff  |unspecified   |mult_exponence         |  2|
-|fut.aff  |unspecified   |                       | 15|
-|fut.neg  |dialect_var   |fusion                 |  3|
-|fut.neg  |dialect_var   |                       |  2|
-|fut.neg  |formal        |fusion                 |  1|
-|fut.neg  |formal        |                       | 20|
-|fut.neg  |informal      |fusion                 | 20|
-|fut.neg  |informal      |                       |  2|
-|fut.neg  |sociolect_var |fusion                 |  5|
-|fut.neg  |sociolect_var |fusion; morphophon     |  1|
-|fut.neg  |sociolect_var |variable_order         |  2|
-|fut.neg  |sociolect_var |                       |  1|
-|fut.neg  |unspecified   |fusion                 |  7|
-|fut.neg  |unspecified   |                       | 13|
-|nfut.aff |dialect_var   |fusion                 |  2|
-|nfut.aff |dialect_var   |                       |  4|
-|nfut.aff |informal      |fusion                 |  1|
-|nfut.aff |sociolect_var |fusion                 |  2|
-|nfut.aff |sociolect_var |fusion; mult_exponence |  1|
-|nfut.aff |sociolect_var |                       | 19|
-|nfut.aff |unspecified   |mult_exponence         |  2|
-|nfut.aff |unspecified   |                       | 39|
-|nfut.neg |dialect_var   |fusion                 |  1|
-|nfut.neg |dialect_var   |                       |  5|
-|nfut.neg |formal        |                       |  4|
-|nfut.neg |informal      |fusion                 |  5|
-|nfut.neg |sociolect_var |fusion                 |  3|
-|nfut.neg |sociolect_var |                       |  7|
-|nfut.neg |unspecified   |fusion                 |  6|
-|nfut.neg |unspecified   |                       | 29|
+|paradigm |variants_tag |analysis_tag |  n|
+|:--------|:------------|:------------|--:|
+|pron     |unspecified  |             |  8|
+|fut.aff  |dialect_var  |fusion       | 10|
+|fut.aff  |dialect_var  |             |  7|
+|fut.aff  |formal       |             | 68|
+|fut.aff  |informal     |fusion       | 85|
+|fut.aff  |informal     |             |  8|
+|fut.aff  |unspecified  |             |  1|
+|fut.neg  |dialect_var  |fusion       |  3|
+|fut.neg  |dialect_var  |             |  3|
+|fut.neg  |formal       |fusion       |  1|
+|fut.neg  |formal       |             | 38|
+|fut.neg  |informal     |fusion       | 54|
+|nfut.aff |dialect_var  |             | 11|
+|nfut.aff |formal       |             | 20|
+|nfut.aff |informal     |fusion       | 18|
+|nfut.aff |informal     |             | 19|
+|nfut.aff |unspecified  |             | 57|
+|nfut.neg |dialect_var  |             |  3|
+|nfut.neg |formal       |             | 19|
+|nfut.neg |informal     |fusion       | 19|
+|nfut.neg |unspecified  |             | 20|
 
 
 **Language varieties**
